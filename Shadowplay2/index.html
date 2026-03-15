@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShadowPlay</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">ShadowPlay</div>
+        <nav>
+            <ul>
+                <li><a href="#games">Games</a></li>
+                <li><a href="#music">Music</a></li>
+                <li><a href="#movies">Movies</a></li>
+                <li><a href="#upload">Upload</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Featured Hero -->
+    <section id="hero">
+        <h1>Discover Apps, Games & Media</h1>
+        <p>Your black-and-white cinematic platform</p>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games">
+        <h2>Games</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Example Game</h3>
+                <iframe src="https://example.com/game" width="250" height="150"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Music Section -->
+    <section id="music">
+        <h2>Music</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Example Song</h3>
+                <audio controls>
+                    <source src="uploads/example-song.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movies Section -->
+    <section id="movies">
+        <h2>Movies</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Example Movie</h3>
+                <video width="250" controls>
+                    <source src="uploads/example-movie.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section id="upload">
+        <h2>Upload Your Content</h2>
+        <form id="uploadForm">
+            <input type="file" name="file">
+            <button type="submit">Upload</button>
+        </form>
+    </section>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

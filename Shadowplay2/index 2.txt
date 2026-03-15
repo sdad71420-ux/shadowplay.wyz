@@ -1,0 +1,39 @@
+<!-- Games Section -->
+<section id="games">
+    <h2>Games</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="images/game1.jpg" alt="Example Game">
+            <h3>Example Game</h3>
+            <iframe src="https://example.com/game" width="250" height="150"></iframe>
+        </div>
+    </div>
+</section>
+
+<!-- Music Section -->
+<section id="music">
+    <h2>Music</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="images/music1.jpg" alt="Example Song">
+            <h3>Example Song</h3>
+            <audio controls>
+                <source src="uploads/example-song.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+</section>
+
+<!-- Movies Section -->
+<section id="movies">
+    <h2>Movies</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="images/movie1.jpg" alt="Example Movie">
+            <h3>Example Movie</h3>
+            <video width="250" controls>
+                <source src="uploads/example-movie.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+</section>
